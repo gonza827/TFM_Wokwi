@@ -1,0 +1,194 @@
+name: "Bateria de escenarios TFM"
+version: 1
+author: "Gonzalo"
+
+steps:
+  # Escenario 0: Funcionamiento normal
+  - set-control:
+      part-id: potV
+      name: position
+      value: 0.8
+  - set-control:
+      part-id: potI
+      name: position
+      value: 0.3333
+  - set-control:
+      part-id: dht
+      name: temperature
+      value: 35
+  - set-control:
+      part-id: dht
+      name: humidity
+      value: 40
+  - delay: 10000ms
+
+  # Escenario 1: Sobretension
+  - set-control:
+      part-id: potV
+      name: position
+      value: 0.9333
+  - set-control:
+      part-id: potI
+      name: position
+      value: 0.3333
+  - set-control:
+      part-id: dht
+      name: temperature
+      value: 35
+  - set-control:
+      part-id: dht
+      name: humidity
+      value: 40
+  - delay: 10000ms
+
+  # Escenario 2: Caida de tension
+  - set-control:
+      part-id: potV
+      name: position
+      value: 0.6
+  - set-control:
+      part-id: potI
+      name: position
+      value: 0.3333
+  - set-control:
+      part-id: dht
+      name: temperature
+      value: 35
+  - set-control:
+      part-id: dht
+      name: humidity
+      value: 40
+  - delay: 10000ms
+
+  # Escenario 3: Sobrecorriente
+  - set-control:
+      part-id: potV
+      name: position
+      value: 0.8
+  - set-control:
+      part-id: potI
+      name: position
+      value: 0.9167
+  - set-control:
+      part-id: dht
+      name: temperature
+      value: 35
+  - set-control:
+      part-id: dht
+      name: humidity
+      value: 40
+  - delay: 10000ms
+
+  # Escenario 4: Sobretemperatura
+  - set-control:
+      part-id: potV
+      name: position
+      value: 0.8
+  - set-control:
+      part-id: potI
+      name: position
+      value: 0.3333
+  - set-control:
+      part-id: dht
+      name: temperature
+      value: 75
+  - set-control:
+      part-id: dht
+      name: humidity
+      value: 40
+  - delay: 10000ms
+
+  # Escenario 5: Humedad elevada
+  - set-control:
+      part-id: potV
+      name: position
+      value: 0.8
+  - set-control:
+      part-id: potI
+      name: position
+      value: 0.3333
+  - set-control:
+      part-id: dht
+      name: temperature
+      value: 35
+  - set-control:
+      part-id: dht
+      name: humidity
+      value: 80
+  - delay: 10000ms
+
+  # Escenario 6: Temperatura y humedad elevadas
+  - set-control:
+      part-id: potV
+      name: position
+      value: 0.8
+  - set-control:
+      part-id: potI
+      name: position
+      value: 0.3333
+  - set-control:
+      part-id: dht
+      name: temperature
+      value: 75
+  - set-control:
+      part-id: dht
+      name: humidity
+      value: 80
+  - delay: 10000ms
+
+  # Escenario 7: Sobrecorriente y sobretemperatura
+  - set-control:
+      part-id: potV
+      name: position
+      value: 0.8
+  - set-control:
+      part-id: potI
+      name: position
+      value: 0.9167
+  - set-control:
+      part-id: dht
+      name: temperature
+      value: 75
+  - set-control:
+      part-id: dht
+      name: humidity
+      value: 40
+  - delay: 10000ms
+
+  # Escenario 8: Sobretension y humedad elevada
+  - set-control:
+      part-id: potV
+      name: position
+      value: 0.9333
+  - set-control:
+      part-id: potI
+      name: position
+      value: 0.3333
+  - set-control:
+      part-id: dht
+      name: temperature
+      value: 35
+  - set-control:
+      part-id: dht
+      name: humidity
+      value: 80
+  - delay: 10000ms
+
+  # Escenario 9: Multiples anomalias
+  - set-control:
+      part-id: potV
+      name: position
+      value: 0.9333
+  - set-control:
+      part-id: potI
+      name: position
+      value: 0.9167
+  - set-control:
+      part-id: dht
+      name: temperature
+      value: 75
+  - set-control:
+      part-id: dht
+      name: humidity
+      value: 80
+  - delay: 10000ms

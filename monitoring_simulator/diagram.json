@@ -9,7 +9,7 @@
       "id": "dht",
       "top": -130,
       "left": 250,
-      "attrs": { "temperature": "35", "humidity": "40" }
+      "attrs": { "temperature": "75", "humidity": "40" }
     },
     {
       "type": "wokwi-potentiometer",
